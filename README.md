@@ -8,6 +8,9 @@
 
 ⚡️ This library handles schema creation and migrations for Quartz.NET using EntityFrameworkCore migrations toolkit with one line of configuration ⚡️
 
+> [!IMPORTANT]
+> **On Quartz.NET 4.9 and later, use [`Quartz.EntityFrameworkCore`](https://www.nuget.org/packages/Quartz.EntityFrameworkCore)**, the official package the Quartz.NET project maintains with each release's schema. [Moving off AppAny](https://www.quartz-scheduler.net/documentation/quartz-4.x/packages/entity-framework-core.html#moving-off-appany) shows the one migration that takes an AppAny 0.6.3 schema over to it. This package stays for Quartz.NET 3.x.
+
 ## 💡 Supported drivers 💡
 
 - [x] [MySQL](https://www.nuget.org/packages/Pomelo.EntityFrameworkCore.MySql)
